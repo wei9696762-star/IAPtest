@@ -1,10 +1,11 @@
-<img width="1262" height="881" alt="Pasted image 20261229232629" src="https://github.com/user-attachments/assets/0f258243-4a10-4ded-8534-1fb02c6fba52" /># IAP测试
+# IAP测试
 **说明**：只完成了boot升级用串口，app里添加串口和wifi可以和上位机简单通讯。flash划分boot区、参数区、运行区、存储区三个区。没有以太网通信（手上还没有相关模块，暂时还没有弄）
-<img width="1558" height="2166" alt="图片1" src="https://github.com/user-attachments/assets/1d503d3f-b917-46a8-807e-ee61383b3a58" />
+<img width="1558" height="2166" alt="image" src="https://github.com/user-attachments/assets/54364919-0ed0-48c4-bb40-1616e9561613" />
 
 ### 第一步
 先烧录了Boot和AppV1版本（无freeRTos和WiFi通信），运行正常。
-<img width="999" height="861" alt="Pasted image 20261229232051" src="https://github.com/user-attachments/assets/47a3b752-d8d2-475f-8dcb-027ccea7d951" />
+<img width="1167" height="833" alt="image" src="https://github.com/user-attachments/assets/08127e80-e345-426d-8490-e090a78a953d" />
+
 
 ### 第二步
 进行IAP升级，上位机发送AppV2的包
