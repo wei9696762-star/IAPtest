@@ -1,0 +1,13 @@
+app\heap_4.o: ../FreeRTOS/Src/heap_4.c
+app\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+app\heap_4.o: ../FreeRTOS/Inc/FreeRTOS.h
+app\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+app\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+app\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+app\heap_4.o: ../FreeRTOS/Inc/projdefs.h
+app\heap_4.o: ../FreeRTOS/Inc/portable.h
+app\heap_4.o: ../FreeRTOS/Inc/deprecated_definitions.h
+app\heap_4.o: ../FreeRTOS/Src/portmacro.h
+app\heap_4.o: ../FreeRTOS/Inc/mpu_wrappers.h
+app\heap_4.o: ../FreeRTOS/Inc/task.h
+app\heap_4.o: ../FreeRTOS/Inc/list.h

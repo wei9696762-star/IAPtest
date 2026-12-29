@@ -1,0 +1,12 @@
+app\list.o: ../FreeRTOS/Src/list.c
+app\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+app\list.o: ../FreeRTOS/Inc/FreeRTOS.h
+app\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+app\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+app\list.o: ../Core/Inc/FreeRTOSConfig.h
+app\list.o: ../FreeRTOS/Inc/projdefs.h
+app\list.o: ../FreeRTOS/Inc/portable.h
+app\list.o: ../FreeRTOS/Inc/deprecated_definitions.h
+app\list.o: ../FreeRTOS/Src/portmacro.h
+app\list.o: ../FreeRTOS/Inc/mpu_wrappers.h
+app\list.o: ../FreeRTOS/Inc/list.h

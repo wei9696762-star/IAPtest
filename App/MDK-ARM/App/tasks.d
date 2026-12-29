@@ -1,0 +1,16 @@
+app\tasks.o: ../FreeRTOS/Src/tasks.c
+app\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+app\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+app\tasks.o: ../FreeRTOS/Inc/FreeRTOS.h
+app\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+app\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+app\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+app\tasks.o: ../FreeRTOS/Inc/projdefs.h
+app\tasks.o: ../FreeRTOS/Inc/portable.h
+app\tasks.o: ../FreeRTOS/Inc/deprecated_definitions.h
+app\tasks.o: ../FreeRTOS/Src/portmacro.h
+app\tasks.o: ../FreeRTOS/Inc/mpu_wrappers.h
+app\tasks.o: ../FreeRTOS/Inc/task.h
+app\tasks.o: ../FreeRTOS/Inc/list.h
+app\tasks.o: ../FreeRTOS/Inc/timers.h
+app\tasks.o: ../FreeRTOS/Inc/stack_macros.h
